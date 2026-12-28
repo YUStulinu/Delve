@@ -4,7 +4,7 @@
 
 Delve is a skill for AI agents. You tell your agent what your players will explore, and it hands you a finished dungeon: maps for the game master and the players, a guide to every room and battle maps to print. A script on your computer draws it, with no image AI and no API key, and proves that it can be finished.
 
-> **Get it.** [Dungeon Map Maker for D&D: Battle Maps & One-Shots](https://agensi.io/skills/dungeon-map-maker-for-d-d-battle-maps-one-shots) on Agensi, $5. Also on [Payhip](https://payhip.com/b/bwadg) and [Gumroad](https://iustinprodan.gumroad.com/l/egephx). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
+> **Get it.** [Dungeon Map Maker for D&D: Battle Maps & One-Shots](https://agensi.io/skills/dungeon-map-maker-for-d-d-battle-maps-one-shots) on Agensi, $5. Also on [Payhip](https://payhip.com/b/bwadg) and [Gumroad](https://iustinprodan.gumroad.com/l/egephx). In review on [AgentAlley](https://agentalley.io/creators/Iustin%20Prodan/). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
 
 [Watch the 53-second demo](docs/demo.webm)
 
@@ -25,8 +25,6 @@ The guide to the rooms, with a text to read aloud, notes, foes and loot:
 | ![One page of a battle map](docs/battle-1.png) | ![Glowworm Hollow](docs/glowworm-hollow-players.png) |
 
 To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [for the players](docs/drowned-abbey-players.pdf), [a battle map](docs/bell-battle.pdf) (PDF).
-
-**Printing at tabletop scale.** The battle map spans two A4 sheets. Print at 100% (Actual Size) with scaling disabled. Before joining the sheets, measure one grid square on each page. It should be 1 inch (25.4 mm) across. Each Drowned Abbey overview fits on a single A4 sheet.
 
 ## What you get
 
@@ -91,5 +89,3 @@ The players' map has no numbers, locks, traps or secret doors, and hidden rooms 
 ## About this repository
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
-
-Documentation coordination and [print guide](https://github.com/YUStulinu/Delve/commit/c5aa8784b97e8f11574df38e9dc6123ea53991aa) by [@codex](https://github.com/codex).
