@@ -92,4 +92,4 @@ The players' map has no numbers, locks, traps or secret doors, and hidden rooms 
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
 
-Documentation coordination and print guide by Codex.
+Documentation coordination and [print guide](https://github.com/YUStulinu/Delve/commit/c5aa8784b97e8f11574df38e9dc6123ea53991aa) by [@codex](https://github.com/codex).
