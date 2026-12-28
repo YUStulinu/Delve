@@ -26,6 +26,8 @@ The guide to the rooms, with a text to read aloud, notes, foes and loot:
 
 To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [for the players](docs/drowned-abbey-players.pdf), [a battle map](docs/bell-battle.pdf) (PDF).
 
+**Printing at tabletop scale.** The battle map spans two A4 sheets. Print at 100% (Actual Size) with scaling disabled. Before joining the sheets, measure one grid square on each page. It should be 1 inch (25.4 mm) across. Each Drowned Abbey overview fits on a single A4 sheet.
+
 ## What you get
 
 - A map for the game master with numbered rooms, doors, locks, traps and secret doors, as PDF and PNG.
@@ -89,3 +91,5 @@ The players' map has no numbers, locks, traps or secret doors, and hidden rooms 
 ## About this repository
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
+
+Documentation coordination and print guide by Codex.
