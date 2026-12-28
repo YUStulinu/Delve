@@ -16,6 +16,8 @@ Every picture here was drawn by the skill, from invented examples.
 |---|---|
 | ![The Drowned Abbey with numbers, locks, traps and secret doors](docs/drowned-abbey-gm.png) | ![The same dungeon without its secrets](docs/drowned-abbey-players.png) |
 
+**Sharing with players.** Download [the player map (PNG)](docs/drowned-abbey-players.png) and send the image to your group. This page also shows the game master's map and room notes, so sharing the page itself would reveal the secrets.
+
 The guide to the rooms, with a text to read aloud, notes, foes and loot:
 
 ![A page of the room guide](docs/page-rooms.png)
