@@ -36,7 +36,7 @@ To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [f
 - The same map for the players without any of that. Hidden rooms and the corridors to them are not on it, and no missing number gives them away.
 - An adventure to read or print: the hook, the way through, and for each room a text to read aloud, notes, foes, loot and exits.
 - Battle maps at 1 inch a square for A4 or Letter. Large rooms are cut along the grid into pages to put together.
-- A picture on an exact grid for a virtual tabletop, with the columns, rows and pixels to type in.
+- A file for your virtual tabletop (Universal VTT) with the map, the grid, the walls, the doors and the light of fires, so nobody draws walls by hand. Also as a plain picture.
 - Seven kinds of places: crypt, ruin, temple, prison, cave, mine and sewer, in three sizes from one evening to several.
 - Four styles: parchment, blueprint, night and black and white to save ink.
 - The same dungeon again whenever you want: each one has a number. Move a key or a door in the file, and it is checked again.
@@ -46,7 +46,7 @@ To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [f
 - Make a crypt for tonight's one-shot, four players of level 3
 - Draw a cave map with a players' version that hides the secret doors
 - Print the boss room as a battle map with 1-inch squares
-- Make a flooded mine for our virtual table
+- Make a flooded mine for our virtual table, with walls and doors
 - Write a short adventure about a bell that rings under a village
 
 ## Checked, not guessed
@@ -54,6 +54,7 @@ To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [f
 - The script walks the dungeon square by square like a party that finds no secret door. It takes each key it reaches and opens what that key opens. The report shows the way.
 - It counts the rooms that nobody can go around and the loops that give your players a choice.
 - In the tests, three different searches gave the same answer for 70 dungeons, and again after keys and doors were moved at random.
+- The walls were tested too: on hundreds of dungeons, lines of sight in every direction end at a wall, every way stays open, and no secret door shows.
 - If your own change shuts the players out, it names the door and the rooms where its key may lie.
 
 ## Good to know
@@ -63,7 +64,7 @@ To print: [The Drowned Abbey for the game master](docs/drowned-abbey-gm.pdf), [f
 - The proof is about ways and keys. It does not judge whether the fights are fair, and it does not know about riddles or passwords in your text.
 - Your agent writes the rooms and suggests foes for your level. That is an estimate: check it with the rules of your game.
 - It brings no rules and no monster statistics. It is not made or endorsed by the publisher of D&D or of any other game.
-- For a virtual tabletop you get the picture and the grid, not the walls for line of sight.
+- The virtual tabletop file follows the published format. It was not tried inside each program, so look at it there before the game.
 
 **Needs:** an agent that can run commands, such as Claude Code, Codex or Cursor, and Python 3.10 or newer (no packages). It works offline.
 
@@ -76,7 +77,7 @@ The script walks through the finished dungeon like a party that finds no secret 
 For D&D and any other fantasy game with rooms and corridors. The squares are 5 feet. The skill brings no rules: your agent suggests foes, and you check them with your own rule book.
 
 **Can I use it with Roll20, Foundry or another virtual tabletop?**
-Yes, as a picture. The report gives the number of columns and rows and the pixels for each square to type in. Walls for line of sight are not included. It was not tried inside those programs.
+Yes. You get a Universal VTT file (.uvtt) with the picture, grid, walls and doors. Roll20 takes it when you make a new page; its dynamic lighting needs a paid plan there. Foundry needs a module that imports such files. Any other program can use the plain picture. The file follows the published format, but it was not tried inside those programs.
 
 **Can I change the map?**
 Yes. Doors, keys, traps and furniture are lines in a small file. Ask your agent to change them, and the dungeon is checked again. New rooms come from digging again.
