@@ -4,7 +4,7 @@
 
 Delve is a skill for AI agents. You tell your agent what your players will explore, and it hands you a finished dungeon: maps for the game master and the players, a guide to every room and battle maps to print. A script on your computer draws it, with no image AI and no API key, and proves that it can be finished.
 
-> **Get it.** [Dungeon Map Maker for D&D: Battle Maps & One-Shots](https://agensi.io/skills/dungeon-map-maker-for-d-d-battle-maps-one-shots) on Agensi, $5. Also on [Payhip](https://payhip.com/b/bwadg) and [Gumroad](https://iustinprodan.gumroad.com/l/egephx). In review on [AgentAlley](https://agentalley.io/creators/Iustin%20Prodan/). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
+> **Get it.** [Dungeon Map Maker for D&D: Battle Maps & One-Shots](https://agensi.io/skills/dungeon-map-maker-for-d-d-battle-maps-one-shots) on Agensi, $5. Also on [Payhip](https://payhip.com/b/bwadg), [Gumroad](https://iustinprodan.gumroad.com/l/egephx) and [AgentAlley](https://agentalley.io/item/?slug=dungeon-map-maker-for-d-d-battle-maps-one-shots). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
 
 [Watch the 53-second demo](docs/demo.webm)
 
